@@ -29,14 +29,5 @@ Server chạy ở:
 http://localhost:3000
 ```
 
-## Các API chính
 
-```text
-POST /users/register
-POST /users/login
-POST /posts?apiKey=<apiKey>
-PUT /posts/:id?apiKey=<apiKey>
-PATCH /posts/:id?apiKey=<apiKey>
-```
 
-Lưu ý: file `.env` chỉ dùng để chạy project trên máy cá nhân, không đưa file này lên github.
