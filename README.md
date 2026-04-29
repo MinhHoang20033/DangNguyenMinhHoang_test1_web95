@@ -10,7 +10,7 @@ Cài thư viện:
 npm install
 ```
 
-Tạo file `.env` ở thư mục gốc của project và thêm nội dung sau:
+Tạo file `.env`:
 
 ```env
 PORT=3000
@@ -19,7 +19,7 @@ MONGODB_URI=mongodb://127.0.0.1:27017/test1_midterm
 
 Chạy server:
 
-```bash
+```bash 
 npm start
 ```
 
